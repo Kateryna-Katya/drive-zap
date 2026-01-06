@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/velaro-mindz/",
+    "build": "vite build --base=/drive-zap/",
     "preview": "vite preview"
   },
   "devDependencies": {
